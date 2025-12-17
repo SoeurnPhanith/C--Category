@@ -1,0 +1,10 @@
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\obj\Debug\C#_PrepareLesson.csproj.AssemblyReference.cache
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\obj\Debug\C#_PrepareLesson.csproj.CoreCompileInputs.cache
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\bin\Debug\C#_PrepareLesson.exe.config
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\bin\Debug\C#_PrepareLesson.exe
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\bin\Debug\C#_PrepareLesson.pdb
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\bin\Debug\Newtonsoft.Json.dll
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\bin\Debug\Newtonsoft.Json.xml
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\obj\Debug\C#_Prepa.11B75BE3.Up2Date
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\obj\Debug\C#_PrepareLesson.exe
+D:\C#\C#_PrepareLesson\C#_PrepareLesson\obj\Debug\C#_PrepareLesson.pdb
