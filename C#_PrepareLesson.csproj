@@ -46,33 +46,76 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="array_object\crud\MainStudents.cs" />
-    <Compile Include="array_object\crud\Students.cs" />
-    <Compile Include="array_object\Developer.cs" />
-    <Compile Include="array_object\MainDeveloper.cs" />
-    <Compile Include="CheckUserInput.cs" />
-    <Compile Include="constructor\MainStudents.cs" />
-    <Compile Include="constructor\MainUser.cs" />
-    <Compile Include="constructor\Students.cs" />
-    <Compile Include="constructor\Users.cs" />
-    <Compile Include="encapsulation\MainProductPart2.cs" />
-    <Compile Include="encapsulation\MainProducts.cs" />
-    <Compile Include="encapsulation\Products.cs" />
-    <Compile Include="encapsulation\ProductsPart2.cs" />
+    <Compile Include="oop\abstraction\abstract_class\Animals.cs" />
+    <Compile Include="oop\abstraction\abstract_class\C#Programming.cs" />
+    <Compile Include="oop\abstraction\abstract_class\CppProgramming.cs" />
+    <Compile Include="oop\abstraction\abstract_class\JavaProgramming.cs" />
+    <Compile Include="oop\abstraction\abstract_class\Mians.cs" />
+    <Compile Include="oop\abstraction\abstract_class\Programming.cs" />
+    <Compile Include="oop\abstraction\interf\Bank.cs" />
+    <Compile Include="oop\abstraction\interf\Deposit.cs" />
+    <Compile Include="oop\abstraction\interf\Show.cs" />
+    <Compile Include="oop\abstraction\interf\WithDraw.cs" />
+    <Compile Include="oop\array_object\crud\MainStudents.cs" />
+    <Compile Include="oop\array_object\crud\Students.cs" />
+    <Compile Include="oop\array_object\Developer.cs" />
+    <Compile Include="oop\array_object\MainDeveloper.cs" />
+    <Compile Include="basic\validate\CheckUserInput.cs" />
+    <Compile Include="collection\dictionary\DemoDictionary.cs" />
+    <Compile Include="collection\list\crud\App.cs" />
+    <Compile Include="collection\list\crud\Products.cs" />
+    <Compile Include="collection\list\crud\ProductService.cs" />
+    <Compile Include="collection\list\crud\ProductServiceImplement.cs" />
+    <Compile Include="collection\list\crud\Users.cs" />
+    <Compile Include="collection\list\crud\UsersService.cs" />
+    <Compile Include="collection\list\crud\UsersServiceImplement.cs" />
+    <Compile Include="collection\list\DemoList.cs" />
+    <Compile Include="collection\list\ListObject.cs" />
+    <Compile Include="oop\constructor\MainStudents.cs" />
+    <Compile Include="oop\constructor\MainUser.cs" />
+    <Compile Include="oop\constructor\Students.cs" />
+    <Compile Include="oop\constructor\Users.cs" />
+    <Compile Include="oop\encapsulation\MainProductPart2.cs" />
+    <Compile Include="oop\encapsulation\MainProducts.cs" />
+    <Compile Include="oop\encapsulation\Products.cs" />
+    <Compile Include="oop\encapsulation\ProductsPart2.cs" />
+    <Compile Include="implement_after_oop\generic\DemoGeneric.cs" />
+    <Compile Include="implement_after_oop\generic\FunctionGeneric.cs" />
+    <Compile Include="oop\inheritance\break_file\Person.cs" />
+    <Compile Include="oop\inheritance\break_file\Teacher.cs" />
+    <Compile Include="oop\inheritance\hierachical\Animals.cs" />
+    <Compile Include="oop\inheritance\hierachical\MainAnimals.cs" />
+    <Compile Include="oop\inheritance\keyword_base\Person.cs" />
+    <Compile Include="oop\inheritance\keyword_base\Staff.cs" />
+    <Compile Include="oop\inheritance\multilevel\EdlerBrther.cs" />
+    <Compile Include="oop\inheritance\multilevel\YoungerBrother.cs" />
+    <Compile Include="oop\inheritance\multilevel\YoungestBrother.cs" />
+    <Compile Include="oop\inheritance\Person.cs" />
+    <Compile Include="oop\inheritance\TestClass.cs" />
+    <Compile Include="oop\polymorphism\overloading\CalculateMain.cs" />
+    <Compile Include="oop\polymorphism\overloading\Student.cs" />
+    <Compile Include="oop\polymorphism\overloading\TestPoly.cs" />
+    <Compile Include="oop\polymorphism\overloading\ToDoCalculate.cs" />
+    <Compile Include="oop\polymorphism\overriding\Animals.cs" />
+    <Compile Include="oop\polymorphism\overriding\Employee.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="relatiionship_class\Category.cs" />
-    <Compile Include="relatiionship_class\MainOfThis.cs" />
-    <Compile Include="relatiionship_class\Products.cs" />
-    <Compile Include="relatiionship_class\student_management\Address.cs" />
-    <Compile Include="relatiionship_class\student_management\MainStudents.cs" />
-    <Compile Include="relatiionship_class\student_management\Students.cs" />
-    <Compile Include="relatiionship_class\student_management\Subject.cs" />
-    <Compile Include="relatiionship_class\student_management\Teacher.cs" />
+    <Compile Include="oop\relatiionship_class\Category.cs" />
+    <Compile Include="oop\relatiionship_class\MainOfThis.cs" />
+    <Compile Include="oop\relatiionship_class\Products.cs" />
+    <Compile Include="oop\relatiionship_class\student_management\Address.cs" />
+    <Compile Include="oop\relatiionship_class\student_management\MainStudents.cs" />
+    <Compile Include="oop\relatiionship_class\student_management\Students.cs" />
+    <Compile Include="oop\relatiionship_class\student_management\Subject.cs" />
+    <Compile Include="oop\relatiionship_class\student_management\Teacher.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
     <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="oop\accessing\" />
+    <Folder Include="oop\class_object\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

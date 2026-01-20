@@ -8,7 +8,6 @@ namespace OOP.relatiionship_class.student_management
 {
     internal class Teacher
     {
-
         private int id;
         private string name;
         private double salary;
