@@ -179,7 +179,7 @@ namespace C__PrepareLesson.array_object.crud
             }
             Console.WriteLine((check)? "remove student success" : "student id not ");
         }
-        public static void Main(String[] args)
+        public static void Mainx(String[] args)
         {
             int option;
           

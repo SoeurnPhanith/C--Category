@@ -8,7 +8,7 @@ namespace OOP.relatiionship_class.student_management
 {
     internal class MainStudents
     {
-        public static void Main(String[] args)
+        public static void Mainx(String[] args)
         {
             //create object from class Students
             Students stu = new Students(

@@ -46,6 +46,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="basic\array\BastPractIseOnArray.cs" />
+    <Compile Include="basic\method\NonReturnMethod.cs" />
+    <Compile Include="basic\method\PassByReference_vs_PassByValue.cs" />
+    <Compile Include="basic\method\PractiseMethod.cs" />
+    <Compile Include="basic\method\ReturnFunction.cs" />
     <Compile Include="oop\abstraction\abstract_class\Animals.cs" />
     <Compile Include="oop\abstraction\abstract_class\C#Programming.cs" />
     <Compile Include="oop\abstraction\abstract_class\CppProgramming.cs" />
@@ -116,6 +121,10 @@
   <ItemGroup>
     <Folder Include="oop\accessing\" />
     <Folder Include="oop\class_object\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="basic\array\Array.txt" />
+    <Content Include="basic\method\Method.txt" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

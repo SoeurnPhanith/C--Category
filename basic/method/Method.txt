@@ -1,0 +1,33 @@
+﻿1.What is method? 
+==> Method or Function is a solution or reab deal yg write code oy tv jea block or bondom 
+code na muy dermby easy to use.
+
+
+2.Why use method? 
+=>> Use we use method for : 
+	1.Reusability
+	2.Scalability
+	3.Easy to fix error
+	4.Clean code 
+	5.make main function less code than before
+
+
+3.Type method?
+==>> In C# method having 2 type : 
+	1. Build-in method (method having in c#)
+	2. User defined-method (method who programming create)
+		+User defined method having 2 type too : 
+			- Return method 
+			- Non return method
+				.About return method and non return method having same 2 type : 
+					>has parameter
+					>No parameter
+
+
+4.Another method type for implement method lesson or lesson in c# : 
+	1.lambda method (lambda expression)
+	2.ref/out method (passBy reference)
+	3.Overloading method
+	4.Asyn method
+
+	
